@@ -1,0 +1,46 @@
+{
+  "cost_stress": [
+    {
+      "cost_mult": 1,
+      "net_pct": -47.133365418908916,
+      "trades": 284,
+      "win_rate": 0.29577464788732394
+    },
+    {
+      "cost_mult": 2,
+      "net_pct": -71.61348453535122,
+      "trades": 290,
+      "win_rate": 0.2620689655172414
+    },
+    {
+      "cost_mult": 3,
+      "net_pct": -85.39917642253593,
+      "trades": 306,
+      "win_rate": 0.24183006535947713
+    },
+    {
+      "cost_mult": 5,
+      "net_pct": -97.56340243965256,
+      "trades": 345,
+      "win_rate": 0.17391304347826086
+    }
+  ],
+  "block_bootstrap_H4": {
+    "net_pct_ci": [
+      -61.63538353491202,
+      -27.808353133653632
+    ],
+    "net_pct_median": -44.9279579102641,
+    "win_rate_ci": [
+      0.2454195432819968,
+      0.3485915492957746
+    ],
+    "p_net_positive": 0.0
+  },
+  "deflated_sharpe": {
+    "sr0_null": 0.08657655730767966,
+    "deflated_prob_skill": 0.0,
+    "n_trials": 8
+  },
+  "n_configs_tried": 8
+}

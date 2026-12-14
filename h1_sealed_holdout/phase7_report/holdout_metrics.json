@@ -1,0 +1,29 @@
+{
+  "model": "mlp",
+  "holdout": "H4",
+  "metrics": {
+    "trades": 284,
+    "win_rate": 0.29577464788732394,
+    "avg_win": 59.572727212564715,
+    "avg_loss": 48.587228138731646,
+    "realized_rr": 1.2260984932597112,
+    "net_pnl": -4713.336541890892,
+    "return_pct": -47.133365418908916,
+    "expectancy": -16.596255429193285,
+    "profit_factor": 0.5149613671690788,
+    "max_drawdown_pct": -47.133365418908916,
+    "sharpe": -15.922938522340077,
+    "sortino": -125.66047698366718,
+    "avg_bars_held": 3.609154929577465,
+    "outcome_mix": {
+      "stop": 0.697,
+      "target": 0.292,
+      "timeout": 0.011
+    }
+  },
+  "buy_and_hold": {
+    "return_pct": 30.789581057425288,
+    "max_drawdown_pct": -7.806528655118089,
+    "final_equity": 13078.95810574253
+  }
+}

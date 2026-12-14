@@ -1,0 +1,47 @@
+{
+  "chosen_model": "mlp",
+  "retrain_every": 168,
+  "policies": {
+    "expanding": {
+      "trades": 942,
+      "win_rate": 0.321656050955414,
+      "avg_win": 46.13887368000838,
+      "avg_loss": 34.463296604901664,
+      "realized_rr": 1.3387829437490932,
+      "net_pnl": -8041.967805489611,
+      "return_pct": -80.41967805489611,
+      "expectancy": -8.537120812621682,
+      "profit_factor": 0.6348219592425277,
+      "max_drawdown_pct": -81.16885045606242,
+      "sharpe": -12.73668856001851,
+      "sortino": -124.78452877213302,
+      "avg_bars_held": 3.1687898089171975,
+      "outcome_mix": {
+        "stop": 0.675,
+        "target": 0.321,
+        "timeout": 0.004
+      }
+    },
+    "rolling": {
+      "trades": 944,
+      "win_rate": 0.3220338983050847,
+      "avg_win": 46.09988821303896,
+      "avg_loss": 34.45632967772438,
+      "realized_rr": 1.3379221943897872,
+      "net_pnl": -8037.684976979754,
+      "return_pct": -80.37684976979753,
+      "expectancy": -8.514496797648055,
+      "profit_factor": 0.6355130423351489,
+      "max_drawdown_pct": -81.12766084520398,
+      "sharpe": -12.716742525221944,
+      "sortino": -124.66750839541494,
+      "avg_bars_held": 3.155720338983051,
+      "outcome_mix": {
+        "stop": 0.675,
+        "target": 0.321,
+        "timeout": 0.004
+      }
+    }
+  },
+  "regime_performance": {}
+}
